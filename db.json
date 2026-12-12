@@ -1,0 +1,28 @@
+{
+  "blogs": [
+    {
+      "title": "The Importance of Learning New Skills",
+      "content": "Learning new skills is one of the best ways to improve ourselves. Every day gives us an opportunity to discover something new, develop our knowledge, and become more confident.\n\nIn today's world, technology is changing rapidly. Learning skills such as programming, communication, data analysis, and problem-solving can help us grow personally and professionally.\n\nLearning does not always require a classroom. We can learn through online courses, books, tutorials, practical projects, and everyday experiences.\n\nThe most important thing is consistency. Even spending thirty minutes every day learning something new can make a significant difference over time.\n\nWe should never be afraid of making mistakes because mistakes are part of the learning process. With patience, curiosity, and practice, we can achieve our goals.",
+      "image": "",
+      "video": "",
+      "createdAt": "2026-12-12T08:34:04.593Z",
+      "id": 1
+    },
+    {
+      "title": "Beautiful Nature",
+      "content": "Nature gives us peace and happiness. Mountains, rivers, forests, and beautiful landscapes remind us how wonderful our planet is. We should protect nature and keep our environment clean.",
+      "image": "https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=900",
+      "video": "",
+      "createdAt": "2026-12-12T08:34:53.828Z",
+      "id": 2
+    },
+    {
+      "title": "Learning Through Videos",
+      "content": "Educational videos make learning easier and more interesting. They help us understand difficult topics through visual explanations and practical demonstrations.",
+      "image": "",
+      "video": "https://www.youtube.com/watch?v=jfKfPfyJRdk",
+      "createdAt": "2026-12-12T08:36:52.266Z",
+      "id": 3
+    }
+  ]
+}
