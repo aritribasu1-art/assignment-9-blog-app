@@ -2,7 +2,8 @@
 import { useEffect, useState } from 'react'
 import './App.css'
 
-const API_URL = 'http://localhost:5000/blogs'
+// Deployed Render API
+const API_URL = 'https://assignment-9-blog-app.onrender.com/blogs'
 
 function App() {
   const [blogs, setBlogs] = useState([])
@@ -73,6 +74,7 @@ function App() {
     }
   }
 
+  // Calculate word count
   const wordCount = form.content.trim()
     ? form.content.trim().split(/\s+/).length
     : 0
@@ -113,6 +115,11 @@ function App() {
 
     if (!form.title.trim() || !form.content.trim()) {
       alert('Please enter a title and blog content.')
+      return
+    }
+
+    if (wordCount > 1000) {
+      alert('Blog content cannot exceed 1000 words.')
       return
     }
 
